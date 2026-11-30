@@ -123,7 +123,8 @@
     {"tag":"Singapore","type":"urltest","outbounds":["{all}","ss-out"],"filter":[{"action":"include","keywords":["🇸🇬|SG|sg|新加坡|狮|Singapore"]}]},
     {"tag":"Japan","type":"urltest","outbounds":["{all}","ss-out"],"filter":[{"action":"include","keywords":["🇯🇵|JP|jp|日本|日|Japan"]}]},
     {"tag":"Others","type":"selector","outbounds":["{all}","ss-out"],"filter":[{"action":"exclude","keywords":["🇭🇰|HK|hk|香港|香|🇹🇼|TW|tw|台湾|台|🇸🇬|SG|sg|新加坡|狮|🇯🇵|JP|jp|日本|日|🇺🇸|US|us|美国|美"]}]},
-    {"tag":"Auto","type":"urltest","outbounds":["{all}"],"filter":[{"action":"exclude","keywords":["网站|地址|剩余|过期|时间|有效"]}],"url": "http://www.gstatic.com/generate_204","interval": "10m","tolerance": 50}],
+    {"tag":"Auto","type":"urltest","outbounds":["{all}"],"filter":[{"action":"exclude","keywords":["网站|地址|剩余|过期|时间|有效"]}],"url": "http://www.gstatic.com/generate_204","interval": "10m","tolerance": 50},
+    {"tag":"ss-out","type":"shadowsocks","server":"127.0.0.1","server_port":"1080","password":"","method":"none"}],
   "route": {
     "default_domain_resolver": "ali-udp",
     "default_http_client": "default",
